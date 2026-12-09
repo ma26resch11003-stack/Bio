@@ -2,6 +2,20 @@
 
 Researcher in **applied mathematics and machine learning**, working on the theory and practice of **unrolled deep learning for large-scale inverse problems**, with a focus on **X-ray / CT imaging**.
 
+## 🎓 Education
+-**Ph.D,Applied Mathematics**, IIT Hyderabad, 2026 – present
+**Supervisor**: Prof. C.S. Sastry
+**Thesis topic**: Unrolled deep learning for sparse solutions to large-scale inverse problems
+-**M.Sc., Mathematics**, University of Hyderabad, 2024-2026
+-**B.Sc.(Hons), Mathematics**, Jamia Millia Islamia, 2021-2024
+
+## 🏆 Awards
+- **CSIR NET in Mathematical Sciences**- July 2026 -Lecturship Only, (AIR - 56)
+- **GATE Mathematics**- 2024 (AIR 600)
+- **DST INSIPRE SHE FELLOWSHIP**- During B.Sc. and M.Sc.
+- **University 1st rank holder**- M.Sc., Mathematics- University of Hyderabad
+- **University 1st rank holder**- B.Sc.(Hons), Mathematics- Jamia Millia Islamia
+- **NMMSE** - 8th to 12th
 ## 🔬 Research focus
 
 - **Unrolled deep learning:** turning iterative solvers into interpretable, trainable networks
